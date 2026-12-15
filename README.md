@@ -75,3 +75,4 @@ Templates you create or edit are saved under Documents\CyberLink\Templates. The 
 CyberLink and Media Suite are trademarks of CyberLink Corp. Microsoft, Windows, and DirectShow are trademarks of Microsoft Corporation. Other product names mentioned are the property of their respective owners. Screenshot and menu details may differ between builds of the suite installed from different regional sources.
 
 <!-- m:94365026cc -->
+
